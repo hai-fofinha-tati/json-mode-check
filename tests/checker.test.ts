@@ -46,3 +46,7 @@ test("parses fix flag", () => {
 test("rejects missing file", () => {
   assert.throws(() => parseArgs([]), /missing input file/);
 });
+
+test("rejects unknown options", () => {
+  assert.throws(() => parseArgs(["--nope"]), /unknown option/);
+});
